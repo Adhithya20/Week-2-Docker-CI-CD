@@ -39,4 +39,3 @@ def create_todo():
         "title": todo.title,
         "completed": todo.completed
     }), 201
-    
